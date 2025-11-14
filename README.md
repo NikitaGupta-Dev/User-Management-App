@@ -2,7 +2,7 @@
 A modern and responsive React application for managing user data efficiently. Built to help manage user records with an intuitive UI, real-time feedback, and seamless experience across devices.
 
 🌐 Live Demo
-🔗 View the live app
+🔗 [View the live app](https://user-management-app-by-nikitah-guptaa.netlify.app/)
 
 ✨ Features
 📝 User Registration: Add new users with name, email, and phone number via a user-friendly form.
